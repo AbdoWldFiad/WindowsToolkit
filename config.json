@@ -1,0 +1,31 @@
+
+{
+  "monitor_interval": 5,
+
+  "features": {
+    "logging": false,
+    "backups": false,
+    "watchdog": true,
+    "gpu_monitoring": true
+  },
+
+  "backup_interval_minutes": 60,
+
+  "backup_sources": [
+    "C:\\Users\\Public\\Documents"
+  ],
+
+  "backup_destination": "C:\\WindowsToolkit\\backups",
+
+  "watchdog": {
+    "enabled": true,
+    "check_interval": 20,
+    "applications": [
+      {
+        "name": "Notepad",
+        "process": "notepad.exe",
+        "enabled": false
+      }
+    ]
+  }
+}

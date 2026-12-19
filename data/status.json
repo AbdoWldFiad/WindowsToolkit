@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-19 23:42:03",
+  "cpu": 18.3,
+  "ram": 17.5,
+  "ram_used_gb": 6.0,
+  "ram_total_gb": 34.27,
+  "disk": 83.1,
+  "disk_free_gb": 19.27,
+  "network_sent_mb": 18.56,
+  "network_received_mb": 197.5,
+  "internet": true,
+  "processes": 141,
+  "gpu": {
+    "available": false
+  }
+}
