@@ -104,6 +104,7 @@ WindowsToolkit/
 ```BASH
 git clone 
 cd WindowsToolkit
+./start.bat
 pip install psutil Tkinter
 ```
 
